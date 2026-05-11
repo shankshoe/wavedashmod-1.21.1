@@ -1,0 +1,13 @@
+{
+  "text.autoconfig.wavedashmod.title": "WaveDash Mod Settings",
+
+  "text.autoconfig.wavedashmod.option.airPhaseDuration": "Air Phase Duration",
+  "text.autoconfig.wavedashmod.option.shiftLockDuration": "Shift Lock Duration",
+  "text.autoconfig.wavedashmod.option.slidePhaseDuration": "Slide Phase Duration",
+
+  "text.autoconfig.wavedashmod.option.traction": "Anti-Traction",
+  "text.autoconfig.wavedashmod.option.maxSlideSpeed": "Max Slide Speed",
+  "text.autoconfig.wavedashmod.option.boostStrength": "Boost Strength",
+  "text.autoconfig.wavedashmod.option.downwardForce": "Downward Force",
+  "text.autoconfig.wavedashmod.option.maxBoostSpeed": "Max Boost Speed"
+}

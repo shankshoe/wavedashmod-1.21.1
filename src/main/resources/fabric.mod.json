@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "wavedashmod",
+	"version": "${version}",
+	"name": "wavedashmod",
+	"description": "adds the glorious wavedash from melee to mc",
+	"authors": [
+		"Chefmakes"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/wavedashmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.wavedashmod.Wavedashmod"
+		],
+		"client": [
+			"com.wavedashmod.client.WavedashmodClient"
+		],
+		"modmenu": [
+			"com.wavedashmod.client.WavedashmodMenuIntegration"
+		]
+	},
+	"mixins": [
+		"wavedashmod.mixins.json",
+		{
+			"config": "wavedashmod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
